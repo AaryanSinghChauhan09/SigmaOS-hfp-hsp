@@ -1,3 +1,4 @@
+#![forbid(unsafe_code)]
 fn main() {
     match hfp_hsp::controller_state() {
         Some((p, d)) => println!("controller: powered={p} discoverable={d}"),

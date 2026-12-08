@@ -1,3 +1,4 @@
+#![forbid(unsafe_code)]
 //! SigmaOS-hfp-hsp — Bluetooth Hands-Free/Headset profile audit.
 //!
 //! Parses `bluetoothctl devices`/`info`, classifies device class
