@@ -1,6 +1,6 @@
 ---
 name: sigmaos-hfp-hsp-maintenance
-description: Maintain SigmaOS-hfp-hsp (system): HFP/HSP
+description: "Maintain SigmaOS-hfp-hsp (system): HFP/HSP"
 ---
 
 # SigmaOS-hfp-hsp Maintenance & Parity Skill
