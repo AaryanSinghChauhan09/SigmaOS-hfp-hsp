@@ -1,6 +1,6 @@
 # SigmaOS-hfp-hsp
 
-- **Description:** HFP/HSP
+- **Description:** SigmaOS-hfp-hsp — Multimedia component for SigmaOS.
 - **Language:** rust · **Maturity:** Implemented
 - **Implementation:** Rust crate — 2 source file(s), ~297 non-empty LOC
 - **Tests:** `tests/` present
