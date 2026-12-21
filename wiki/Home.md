@@ -4,7 +4,7 @@ HFP/HSP
 
 ## Overview
 
-`SigmaOS-hfp-hsp` is a SigmaOS component repository. It follows the fleet-wide
+`SigmaOS-hfp-hsp` — Bluetooth Hands-Free/Headset profile audit. It follows the fleet-wide
 engineering principles: single responsibility, fail-fast errors, secure
 defaults, AAA-tested code, and SigmaOS identity only.
 
