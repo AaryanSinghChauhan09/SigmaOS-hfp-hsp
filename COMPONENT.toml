@@ -7,7 +7,7 @@ description = "Bluetooth Hands-Free/Headset profile audit"
 upstream = []
 
 [contract]
-provides = ["component"]
+provides = ["sigmaos-hfp-hsp"]
 depends_on = []
 
 [maturity]
