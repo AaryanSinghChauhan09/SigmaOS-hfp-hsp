@@ -3,7 +3,7 @@ name = "SigmaOS-hfp-hsp"
 tier = 2
 stability = "beta"
 language = "rust"
-description = "HFP/HSP"
+description = "SigmaOS-hfp-hsp — Multimedia component for SigmaOS."
 upstream = []
 
 [contract]
