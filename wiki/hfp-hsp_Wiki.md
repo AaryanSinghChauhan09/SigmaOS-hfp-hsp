@@ -4,7 +4,7 @@ HFP/HSP
 
 ## Component contract
 
-- **Provides:** component
+- **Provides:** `sigmaos-hfp-hsp`
 - **Maturity:** Implemented
 - **Language:** rust
 
