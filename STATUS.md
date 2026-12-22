@@ -4,7 +4,7 @@
 
 ## 1. Current Working Status
 
-- **Description:** HFP/HSP
+- **Description:** Bluetooth Hands-Free/Headset profile audit
 - **Working State:** **Implemented & Tested**
 - **Component Metadata:** Name `SigmaOS-hfp-hsp` · Version `0.1.0` · Kind `multimedia` · Category `Multimedia`
 - **Declared Maturity:** `Implemented` | **Active Registry (`COMPONENTS-ACTIVE.toml`):** No

@@ -1,6 +1,6 @@
 # SigmaOS-hfp-hsp
 
-- **Description:** SigmaOS-hfp-hsp — Multimedia component for SigmaOS.
+- **Description:** Bluetooth Hands-Free/Headset profile audit
 - **Language:** rust · **Maturity:** Implemented
 - **Implementation:** Rust crate — 2 source file(s), ~297 non-empty LOC
 - **Tests:** `tests/` present
